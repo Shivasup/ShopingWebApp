@@ -1,0 +1,80 @@
+.running-page {
+  padding: 40px 80px;
+  background: #f8f8f8;
+  min-height: 100vh;
+}
+
+/* Back */
+.back-btn {
+  text-decoration: none;
+  color: #555;
+  font-size: 14px;
+  display: inline-block;
+  margin-bottom: 20px;
+}
+
+/* Title */
+.running-page h1 {
+  font-size: 32px;
+  margin-bottom: 30px;
+}
+
+/* Filter Row */
+.controls {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 15px 20px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+}
+
+/* Product count */
+.count {
+  font-weight: bold;
+  margin-bottom: 20px;
+}
+
+/* Product Grid */
+.running-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+}
+
+/* Card */
+.running-card {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  transition: 0.3s;
+  cursor: pointer;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.05);
+}
+
+.running-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.1);
+}
+
+/* Image */
+.running-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: contain;
+  background: #f4f4f4;
+  border-radius: 10px;
+  padding: 15px;
+}
+
+/* Text */
+.running-card h4 {
+  margin-top: 15px;
+  font-size: 15px;
+}
+
+.running-card .price {
+  font-weight: bold;
+  margin-top: 8px;
+}

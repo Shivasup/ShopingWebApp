@@ -1,0 +1,54 @@
+.categories {
+  padding: 80px 60px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  background: #f8f8f8;
+}
+
+.cat-card {
+  height: 300px;
+  border-radius: 15px;
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  align-items: flex-end;
+}
+
+.cat-card span {
+  color: white;
+  font-size: 18px;
+  font-weight: 700;
+  margin: 20px;
+  z-index: 2;
+}
+
+.cat-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent, rgba(0,0,0,0.8));
+}
+
+/* Background images */
+.running {
+  background: url("https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb") center/cover;
+}
+
+.lifestyle {
+  background: url("https://images.unsplash.com/photo-1528701800489-20be3cfcabff") center/cover;
+}
+
+.training {
+  background: url("https://images.unsplash.com/photo-1584735175097-719d848f844f") center/cover;
+}
+
+.basketball {
+  background: url("https://images.unsplash.com/photo-1519861531473-9200262188bf") center/cover;
+}
+
+.cat-card:hover {
+  transform: scale(1.05);
+  transition: 0.4s;
+}

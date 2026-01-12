@@ -1,0 +1,54 @@
+.new-arrivals {
+  background: black;
+  color: white;
+  padding: 100px 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.new-left {
+  max-width: 400px;
+}
+
+.small {
+  color: #ff3c2f;
+  letter-spacing: 2px;
+  font-size: 12px;
+}
+
+.desc {
+  margin: 20px 0 30px;
+  color: #ccc;
+  line-height: 1.6;
+}
+
+.explore {
+  background: #ff3c2f;
+  border: none;
+  padding: 14px 28px;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.new-right {
+  display: flex;
+  gap: 30px;
+}
+
+.new-card {
+  background: white;
+  color: black;
+  padding: 20px;
+  border-radius: 14px;
+  width: 220px;
+}
+
+.new-card img {
+  width: 100%;
+}
+
+.highlight {
+  background: #fdd;
+}

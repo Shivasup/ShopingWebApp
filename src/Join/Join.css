@@ -1,0 +1,40 @@
+.join {
+  background: #ff3c2f;
+  color: white;
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.join h2 {
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+.join p {
+  color: #ffdada;
+  margin-bottom: 30px;
+}
+
+.join-form {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.join-form input {
+  padding: 14px 20px;
+  width: 280px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+.join-form button {
+  background: white;
+  color: #ff3c2f;
+  border: none;
+  padding: 14px 30px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}

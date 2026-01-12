@@ -1,0 +1,90 @@
+.coming-container {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #c9bdbd, #1c1c1c);
+  color: white;
+  padding: 50px 80px;
+  text-align: center;
+}
+
+/* Title */
+.coming-container h1 {
+  font-size: 48px;
+  margin-bottom: 10px;
+}
+
+.coming-container p {
+  color: #ccc;
+  margin-bottom: 40px;
+  font-size: 16px;
+}
+
+/* Grid */
+.coming-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+/* Card */
+.coming-card {
+  background: #8e7f7f;
+  border-radius: 15px;
+  padding: 15px;
+  position: relative;
+  transition: 0.3s;
+  box-shadow: 0 10px 25px rgba(4, 4, 4, 0.6);
+}
+
+.coming-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 40px rgba(181, 160, 160, 0.9);
+}
+
+/* Image */
+.coming-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+  background: #222;
+}
+
+/* Shoe Name */
+.coming-card h4 {
+  margin-top: 12px;
+  font-size: 15px;
+}
+
+/* Price */
+.coming-card p {
+  color: #ff3c2f;
+  font-weight: bold;
+  margin-top: 5px;
+}
+
+/* Badge */
+.badge {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: #ff3c2f;
+  color: white;
+  font-size: 11px;
+  padding: 5px 12px;
+  border-radius: 20px;
+}
+
+/* Back button */
+.back-home {
+  text-decoration: none;
+  color: white;
+  border: 1px solid #ff3c2f;
+  padding: 12px 30px;
+  border-radius: 30px;
+  transition: 0.3s;
+}
+
+.back-home:hover {
+  background: #ff3c2f;
+}

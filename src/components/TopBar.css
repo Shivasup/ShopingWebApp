@@ -1,0 +1,14 @@
+.topbar {
+  display: block;
+  background: black;
+  color: white;
+  padding: 8px 0;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.topbar marquee {
+  color: #ff3c2f;
+  font-size: 14px;
+  letter-spacing: 1px;
+}

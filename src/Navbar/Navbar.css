@@ -1,0 +1,56 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.navbar {
+  height: 70px;
+  width: 100%;
+  background: white;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 60px;
+  border-bottom: 1px solid #eee;
+  background-color: #ebeae9;
+}
+
+/* LOGO */
+.logo {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-decoration: none;
+  color: #293996;
+}
+
+/* CENTER MENU */
+.nav-links {
+  display: flex;
+  list-style: none;
+  gap: 35px;
+  font-size: 15px;
+  font-weight: 500;
+}
+
+.nav-links li {
+  cursor: pointer;
+}
+
+/* RIGHT ICONS */
+.icons {
+  display: flex;
+  gap: 25px;
+  font-size: 18px;
+  cursor: pointer;
+}
+.nav-links a {
+  text-decoration: none;   /* removes the underline */
+  color: black;           /* keeps text black */
+}
+
+.nav-links a:hover {
+  color: #ff3c2f;          /* nice STRIDE hover color */
+}
